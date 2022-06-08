@@ -1,3 +1,3 @@
 Welcome to the EQW wiki!
 
-![screenshot](https://drive.google.com/file/d/17Z94S53QA4SS6-LcaGrXIOdr2nfP2AUI/view?usp=sharing)
+![screenshot](https://lh4.googleusercontent.com/-3pddc99emFcnA8TSnJ0hFVp_EPMDUni8FFx42dHLTbjloMmdkpmq8ulGY2sGxnNy1KgDnEtz86aEQ=w2560-h1315)
